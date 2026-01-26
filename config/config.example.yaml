@@ -1,0 +1,9 @@
+# Example DB config for the project
+# Copy this file to config/config.yaml and fill values (do NOT commit secrets)
+
+host: "localhost"
+port: "5432"
+user: "postgres"
+password: "yourpassword"
+dbname: "yourdb"
+sslmode: "disable"

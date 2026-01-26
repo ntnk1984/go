@@ -1,0 +1,35 @@
+# Binaries and build output
+/tmp/
+tmp/
+bin/
+*.exe
+*.exe~
+*.out
+
+# Go vendor (if you use vendoring)
+/vendor/
+
+# Configuration files (don't commit secrets)
+config/config.yaml
+.env
+.env.local
+.env.*.local
+.air.toml
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and test
+*.log
+*.test
+testdata/
+
+# Misc
+node_modules/
+coverage.out
